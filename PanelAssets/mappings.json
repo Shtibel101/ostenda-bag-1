@@ -1,0 +1,3227 @@
+{
+  "Version": 1,
+  "HebrewDayEndsAt": "zrt1",
+  "ShabbosEndsAt": "zrt1",
+  "Mappings": [
+    {
+      "Key": "c12",
+      "Name": "Clock 1",
+      "UserValue": "Clock 1",
+      "Description": "Current time in 12-hour format, e.g., 1:03 ",
+      "Visible": true,
+      "Value": {
+        "type": "clock",
+        "Format": "h:mm",
+        "AmPm": "AsIs",
+        "RoundsSeconds": true,
+        "EntryType": "DynamicClock"
+      }
+    },
+    {
+      "Key": "c12-mc",
+      "Name": "Clock 2",
+      "UserValue": "Clock 2",
+      "Description": "Current time in 12-hour format with AM/PM in uppercase, e.g., 1:03 PM ",
+      "Visible": false,
+      "Value": {
+        "type": "clock",
+        "Format": "h:mm tt",
+        "AmPm": "Upper",
+        "RoundsSeconds": true,
+        "EntryType": "DynamicClock"
+      }
+    },
+    {
+      "Key": "c12-md",
+      "Name": "Clock 3",
+      "UserValue": "Clock 3",
+      "Description": "Current time in 12-hour format with AM/PM as A.M./P.M., e.g., 1:03 P.M. ",
+      "Visible": false,
+      "Value": {
+        "type": "clock",
+        "Format": "h:mm tt",
+        "AmPm": "UpperDots",
+        "RoundsSeconds": true,
+        "EntryType": "DynamicClock"
+      }
+    },
+    {
+      "Key": "c12-ml",
+      "Name": "Clock 4",
+      "UserValue": "Clock 4",
+      "Description": "Current time in 12-hour format with am/pm lowercase, e.g., 1:03 pm ",
+      "Visible": false,
+      "Value": {
+        "type": "clock",
+        "Format": "h:mm tt",
+        "AmPm": "Lower",
+        "RoundsSeconds": true,
+        "EntryType": "DynamicClock"
+      }
+    },
+    {
+      "Key": "c12-mm",
+      "Name": "Clock 5",
+      "UserValue": "Clock 5",
+      "Description": "Current time in 12-hour format with am/pm as a.m./p.m., e.g., 1:03 p.m. ",
+      "Visible": false,
+      "Value": {
+        "type": "clock",
+        "Format": "h:mm tt",
+        "AmPm": "LowerDots",
+        "RoundsSeconds": true,
+        "EntryType": "DynamicClock"
+      }
+    },
+    {
+      "Key": "c12s",
+      "Name": "Clock 6",
+      "UserValue": "Clock 6",
+      "Description": "Current time in 12-hour format with seconds, e.g., 1:03:05 ",
+      "Visible": true,
+      "Value": {
+        "type": "clock",
+        "Format": "h:mm:ss",
+        "AmPm": "AsIs",
+        "RoundsSeconds": false,
+        "EntryType": "DynamicClock"
+      }
+    },
+    {
+      "Key": "c12smc",
+      "Name": "Clock 7",
+      "UserValue": "Clock 7",
+      "Description": "Current time with seconds and AM/PM uppercase, e.g., 1:03:05 PM ",
+      "Visible": false,
+      "Value": {
+        "type": "clock",
+        "Format": "h:mm:ss tt",
+        "AmPm": "Upper",
+        "RoundsSeconds": false,
+        "EntryType": "DynamicClock"
+      }
+    },
+    {
+      "Key": "c12smd",
+      "Name": "Clock 8",
+      "UserValue": "Clock 8",
+      "Description": "Current time with seconds and AM/PM as A.M./P.M., e.g., 1:03:05 P.M. ",
+      "Visible": false,
+      "Value": {
+        "type": "clock",
+        "Format": "h:mm:ss tt",
+        "AmPm": "UpperDots",
+        "RoundsSeconds": false,
+        "EntryType": "DynamicClock"
+      }
+    },
+    {
+      "Key": "c12sml",
+      "Name": "Clock 9",
+      "UserValue": "Clock 9",
+      "Description": "Current time with seconds and am/pm lowercase, e.g., 1:03:05 pm ",
+      "Visible": false,
+      "Value": {
+        "type": "clock",
+        "Format": "h:mm:ss tt",
+        "AmPm": "Lower",
+        "RoundsSeconds": false,
+        "EntryType": "DynamicClock"
+      }
+    },
+    {
+      "Key": "c12smm",
+      "Name": "Clock 10",
+      "UserValue": "Clock 10",
+      "Description": "Current time with seconds and am/pm as a.m./p.m., e.g., 1:03:05 p.m. ",
+      "Visible": false,
+      "Value": {
+        "type": "clock",
+        "Format": "h:mm:ss tt",
+        "AmPm": "LowerDots",
+        "RoundsSeconds": false,
+        "EntryType": "DynamicClock"
+      }
+    },
+    {
+      "Key": "c24",
+      "Name": "Clock 11",
+      "UserValue": "Clock 11",
+      "Description": "Current time in 24-hour format, e.g., 13:03 ",
+      "Visible": false,
+      "Value": {
+        "type": "clock",
+        "Format": "HH:mm",
+        "AmPm": "AsIs",
+        "RoundsSeconds": true,
+        "EntryType": "DynamicClock"
+      }
+    },
+    {
+      "Key": "c24s",
+      "Name": "Clock 12",
+      "UserValue": "Clock 12",
+      "Description": "Current time in 24-hour format with seconds, e.g., 13:03:05 ",
+      "Visible": false,
+      "Value": {
+        "type": "clock",
+        "Format": "HH:mm:ss",
+        "AmPm": "AsIs",
+        "RoundsSeconds": false,
+        "EntryType": "DynamicClock"
+      }
+    },
+    {
+      "Key": "c",
+      "Name": "Clock",
+      "UserValue": "Clock",
+      "Description": "Current time in default clock format ",
+      "Visible": false,
+      "Value": {
+        "type": "defaultClock",
+        "EntryType": "StaticClock"
+      }
+    },
+    {
+      "Key": "dgm1",
+      "Name": "Date 1",
+      "UserValue": "Date 1",
+      "Description": "Current date in MM/DD format, e.g., 08/15 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "MM/dd",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgm1y",
+      "Name": "Date 2",
+      "UserValue": "Date 2",
+      "Description": "Current date in MM/DD/YY format, e.g., 08/15/25 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "MM/dd/yy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgm1yy",
+      "Name": "Date 3",
+      "UserValue": "Date 3",
+      "Description": "Current date in MM/DD/YYYY format, e.g., 08/15/2025 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "MM/dd/yyyy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgms",
+      "Name": "Date 4",
+      "UserValue": "Date 4",
+      "Description": "Current date with short month name, e.g., Aug 15 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "MMM dd",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgmsy",
+      "Name": "Date 5",
+      "UserValue": "Date 5",
+      "Description": "Current date with short month name and 2-digit year, e.g., Aug 15 25 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "MMM dd yy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgmsyy",
+      "Name": "Date 6",
+      "UserValue": "Date 6",
+      "Description": "Current date with short month name and 4-digit year, e.g., Aug 15 2025 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "MMM dd yyyy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgmp",
+      "Name": "Date 7",
+      "UserValue": "Date 7",
+      "Description": "Current date with month abbreviation and period, e.g., Aug. 15 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "MMM. dd",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgmpy",
+      "Name": "Date 8",
+      "UserValue": "Date 8",
+      "Description": "Current date with month abbreviation, period, and 2-digit year, e.g., Aug. 15 25 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "MMM. dd yy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgmpyy",
+      "Name": "Date 9",
+      "UserValue": "Date 9",
+      "Description": "Current date with month abbreviation, period, and 4-digit year, e.g., Aug. 15 2025 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "MMM. dd yyyy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgml",
+      "Name": "Date 10",
+      "UserValue": "Date 10",
+      "Description": "Current date with full month name, e.g., August 15 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "MMMM dd",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgmly",
+      "Name": "Date 11",
+      "UserValue": "Date 11",
+      "Description": "Current date with full month name and 2-digit year, e.g., August 15 25 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "MMMM dd yy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgmlyy",
+      "Name": "Date 12",
+      "UserValue": "Date 12",
+      "Description": "Current date with full month name and 4-digit year, e.g., August 15 2025 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "MMMM dd yyyy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgd1",
+      "Name": "Date 13",
+      "UserValue": "Date 13",
+      "Description": "Current date in DD/MM format, e.g., 15/08 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "dd/MM",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgd1y",
+      "Name": "Date 14",
+      "UserValue": "Date 14",
+      "Description": "Current date in DD/MM/YY format, e.g., 15/08/25 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "dd/MM/yy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgd1yy",
+      "Name": "Date 15",
+      "UserValue": "Date 15",
+      "Description": "Current date in DD/MM/YYYY format, e.g., 15/08/2025 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "dd/MM/yyyy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgds",
+      "Name": "Date 16",
+      "UserValue": "Date 16",
+      "Description": "Current date with short month name after day, e.g., 15 Aug ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "dd MMM",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgdsy",
+      "Name": "Date 17",
+      "UserValue": "Date 17",
+      "Description": "Current date with short month name and 2-digit year after day, e.g., 15 Aug 25 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "dd MMM yy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgdsyy",
+      "Name": "Date 18",
+      "UserValue": "Date 18",
+      "Description": "Current date with short month name and 4-digit year after day, e.g., 15 Aug 2025 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "dd MMM yyyy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgdp",
+      "Name": "Date 19",
+      "UserValue": "Date 19",
+      "Description": "Current date with abbreviated month and period after day, e.g., 15 Aug. ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "dd MMM.",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgdpy",
+      "Name": "Date 20",
+      "UserValue": "Date 20",
+      "Description": "Current date with abbreviated month and period, plus 2-digit year, e.g., 15 Aug. 25 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "dd MMM. yy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgdpyy",
+      "Name": "Date 21",
+      "UserValue": "Date 21",
+      "Description": "Current date with abbreviated month and period, plus 4-digit year, e.g., 15 Aug. 2025 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "dd MMM. yyyy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgdl",
+      "Name": "Date 22",
+      "UserValue": "Date 22",
+      "Description": "Current date with full month name after day, e.g., 15 August ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "dd MMMM",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgdly",
+      "Name": "Date 23",
+      "UserValue": "Date 23",
+      "Description": "Current date with full month name and 2-digit year after day, e.g., 15 August 25 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "dd MMMM yy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dgdlyy",
+      "Name": "Date 24",
+      "UserValue": "Date 24",
+      "Description": "Current date with full month name and 4-digit year after day, e.g., 15 August 2025 ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianDate",
+        "Format": "dd MMMM yyyy",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dh",
+      "Name": "Hebrew Date 1",
+      "UserValue": "Hebrew Date 1",
+      "Description": "Current Hebrew date without the year, e.g., א׳ ניסן",
+      "Visible": true,
+      "Value": {
+        "type": "hebrewDate",
+        "Day": "HebrewDay",
+        "Year": false,
+        "Thousands": false,
+        "Lefak": false,
+        "Punctuation": true,
+        "Cheshvan": "DoubleVav",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dhy",
+      "Name": "Hebrew Date 2",
+      "UserValue": "Hebrew Date 2",
+      "Description": "Current Hebrew date, e.g., א׳ ניסן תש״ס",
+      "Visible": false,
+      "Value": {
+        "type": "hebrewDate",
+        "Day": "HebrewDay",
+        "Year": true,
+        "Thousands": false,
+        "Lefak": false,
+        "Punctuation": true,
+        "Cheshvan": "DoubleVav",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dha",
+      "Name": "Hebrew Date 3",
+      "UserValue": "Hebrew Date 3",
+      "Description": "Current Hebrew date with the thousands, e.g., א׳ ניסן ה׳ תש״ס",
+      "Visible": false,
+      "Value": {
+        "type": "hebrewDate",
+        "Day": "HebrewDay",
+        "Year": true,
+        "Thousands": true,
+        "Lefak": false,
+        "Punctuation": true,
+        "Cheshvan": "DoubleVav",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "dhl",
+      "Name": "Hebrew Date 4",
+      "UserValue": "Hebrew Date 4",
+      "Description": "Current Hebrew date with לפ״ק, e.g., א׳ ניסן תש״ס לפ״ק",
+      "Visible": true,
+      "Value": {
+        "type": "hebrewDate",
+        "Day": "HebrewDay",
+        "Year": true,
+        "Thousands": false,
+        "Lefak": true,
+        "Punctuation": true,
+        "Cheshvan": "DoubleVav",
+        "EntryType": "Date"
+      }
+    },
+    {
+      "Key": "wss",
+      "Name": "Weekday 1",
+      "UserValue": "Weekday 1",
+      "Description": "Short weekday name, e.g., Fri ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianWeekday",
+        "Format": "ddd",
+        "EntryType": "Week"
+      }
+    },
+    {
+      "Key": "wsp",
+      "Name": "Weekday 2",
+      "UserValue": "Weekday 2",
+      "Description": "Short weekday name with a period, e.g., Fri. ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianWeekday",
+        "Format": "ddd.",
+        "EntryType": "Week"
+      }
+    },
+    {
+      "Key": "wsl",
+      "Name": "Weekday 3",
+      "UserValue": "Weekday 3",
+      "Description": "Full weekday name, e.g., Friday ",
+      "Visible": false,
+      "Value": {
+        "type": "gregorianWeekday",
+        "Format": "dddd",
+        "EntryType": "Week"
+      }
+    },
+    {
+      "Key": "whs",
+      "Name": "Jew. Weekday 1",
+      "UserValue": "Jew. Weekday 1",
+      "Description": "Hebrew short weekday name with geresh, e.g., א׳ ",
+      "Visible": false,
+      "Value": {
+        "type": "hebrewWeekday",
+        "Day": "CivilDay",
+        "Short": true,
+        "YomPrefix": false,
+        "ShabbosKodesh": false,
+        "FullSpelling": false,
+        "Punctuation": true,
+        "EntryType": "Week"
+      }
+    },
+    {
+      "Key": "whf",
+      "Name": "Jew. Weekday 2",
+      "UserValue": "Jew. Weekday 2",
+      "Description": "Full Hebrew weekday name e.g., ראשון",
+      "Visible": true,
+      "Value": {
+        "type": "hebrewWeekday",
+        "Day": "CivilDay",
+        "Short": false,
+        "YomPrefix": false,
+        "ShabbosKodesh": false,
+        "FullSpelling": false,
+        "Punctuation": true,
+        "EntryType": "Week"
+      }
+    },
+    {
+      "Key": "spe",
+      "Name": "Parsha English",
+      "UserValue": "Parsha English",
+      "Description": "Weekly Torah portion name in English ",
+      "Visible": false,
+      "Value": {
+        "type": "parsha",
+        "Hebrew": false,
+        "Style": "Ashkenazi",
+        "Separator": " - ",
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sph",
+      "Name": "Parcha Hebrew",
+      "UserValue": "Parcha Hebrew",
+      "Description": "Weekly Torah portion name in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "parsha",
+        "Hebrew": true,
+        "Style": "Ashkenazi",
+        "Separator": " - ",
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sphs",
+      "Name": "Parsha Hebrew Sephardi",
+      "UserValue": "Parsha Hebrew Sephardi",
+      "Description": "Weekly Torah portion name in Hebrew, Sephardi style ",
+      "Visible": true,
+      "Value": {
+        "type": "parsha",
+        "Hebrew": true,
+        "Style": "Sephardi",
+        "Separator": " - ",
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "spes",
+      "Name": "Parsha English Sephardi",
+      "UserValue": "Parsha English Sephardi",
+      "Description": "Weekly Torah portion name in English, Sephardi spelling ",
+      "Visible": true,
+      "Value": {
+        "type": "parsha",
+        "Hebrew": false,
+        "Style": "Sephardi",
+        "Separator": " - ",
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sss",
+      "Name": "Special Shabbos Hebrew",
+      "UserValue": "Special Shabbos Hebrew",
+      "Description": "Special Shabbos name in Hebrew, e.g., שבת שקלים ",
+      "Visible": true,
+      "Value": {
+        "type": "specialShabbos",
+        "Hebrew": true,
+        "Sephardi": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sse",
+      "Name": "Special Shabbos English",
+      "UserValue": "Special Shabbos English",
+      "Description": "Special Shabbos name in English ",
+      "Visible": true,
+      "Value": {
+        "type": "specialShabbos",
+        "Hebrew": false,
+        "Sephardi": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "ssp",
+      "Name": "Special Shabbos Sephardi",
+      "UserValue": "Special Shabbos Sephardi",
+      "Description": "Special Shabbos name in English, Sephardi spelling ",
+      "Visible": true,
+      "Value": {
+        "type": "specialShabbos",
+        "Hebrew": false,
+        "Sephardi": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sos",
+      "Name": "Omer Sefardi",
+      "UserValue": "Omer Sefardi",
+      "Description": "Omer day count in Hebrew Sefard nusach ",
+      "Visible": false,
+      "Value": {
+        "type": "omer",
+        "Day": "HebrewDay",
+        "Text": "Hebrew",
+        "Nusach": "Sefard",
+        "Tonight": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "soa",
+      "Name": "Omer Ashknai",
+      "UserValue": "Omer Ashknai",
+      "Description": "Omer day count in Hebrew Ashkenaz nusach ",
+      "Visible": true,
+      "Value": {
+        "type": "omer",
+        "Day": "HebrewDay",
+        "Text": "Hebrew",
+        "Nusach": "Ashkenaz",
+        "Tonight": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "so1",
+      "Name": "Omer Number",
+      "UserValue": "Omer Number",
+      "Description": "Omer day count as a number ",
+      "Visible": false,
+      "Value": {
+        "type": "omer",
+        "Day": "HebrewDay",
+        "Text": "Number",
+        "Nusach": "Ashkenaz",
+        "Tonight": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sob",
+      "Name": "Omer Ana Bekoach",
+      "UserValue": "Omer Ana Bekoach",
+      "Description": "Omer day Ana Bekoach Word ",
+      "Visible": false,
+      "Value": {
+        "type": "omer",
+        "Day": "HebrewDay",
+        "Text": "AnaBekoachWord",
+        "Nusach": "Ashkenaz",
+        "Tonight": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "som",
+      "Name": "Omer Middah",
+      "UserValue": "Omer Middah",
+      "Description": "Omer day Middah ",
+      "Visible": false,
+      "Value": {
+        "type": "omer",
+        "Day": "HebrewDay",
+        "Text": "Sefirah",
+        "Nusach": "Ashkenaz",
+        "Tonight": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sow",
+      "Name": "Omer Word",
+      "UserValue": "Omer Word",
+      "Description": "Omer day Word ",
+      "Visible": false,
+      "Value": {
+        "type": "omer",
+        "Day": "HebrewDay",
+        "Text": "PsalmWord",
+        "Nusach": "Ashkenaz",
+        "Tonight": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sol",
+      "Name": "Omer Letter",
+      "UserValue": "Omer Letter",
+      "Description": "Omer day Letter ",
+      "Visible": false,
+      "Value": {
+        "type": "omer",
+        "Day": "HebrewDay",
+        "Text": "VerseLetter",
+        "Nusach": "Ashkenaz",
+        "Tonight": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "soe",
+      "Name": "Omer English",
+      "UserValue": "Omer English",
+      "Description": "Omer day count in English ",
+      "Visible": true,
+      "Value": {
+        "type": "omer",
+        "Day": "HebrewDay",
+        "Text": "English",
+        "Nusach": "Ashkenaz",
+        "Tonight": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sok",
+      "Name": "Omer English Weeks",
+      "UserValue": "Omer English Weeks",
+      "Description": "Omer day count in English with weeks ",
+      "Visible": true,
+      "Value": {
+        "type": "omer",
+        "Day": "HebrewDay",
+        "Text": "EnglishWithWeeks",
+        "Nusach": "Ashkenaz",
+        "Tonight": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "soms",
+      "Name": "Omer Middah English",
+      "UserValue": "Omer Middah English",
+      "Description": "Omer day Middah in English ",
+      "Visible": true,
+      "Value": {
+        "type": "omer",
+        "Day": "HebrewDay",
+        "Text": "SefirahEnglish",
+        "Nusach": "Ashkenaz",
+        "Tonight": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sots",
+      "Name": "Omer Tonight Sefardi",
+      "UserValue": "Omer Tonight Sefardi",
+      "Description": "Tonight's Omer count in Hebrew Sefard nusach ",
+      "Visible": true,
+      "Value": {
+        "type": "omer",
+        "Day": "CivilDay",
+        "Text": "Hebrew",
+        "Nusach": "Sefard",
+        "Tonight": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sota",
+      "Name": "Omer Tonight Ashkenazi",
+      "UserValue": "Omer Tonight Ashkenazi",
+      "Description": "Tonight's Omer count in Hebrew Ashkenaz nusach ",
+      "Visible": true,
+      "Value": {
+        "type": "omer",
+        "Day": "CivilDay",
+        "Text": "Hebrew",
+        "Nusach": "Ashkenaz",
+        "Tonight": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sot1",
+      "Name": "Omer Tonight Number",
+      "UserValue": "Omer Tonight Number",
+      "Description": "Tonight's Omer count as a number ",
+      "Visible": true,
+      "Value": {
+        "type": "omer",
+        "Day": "CivilDay",
+        "Text": "Number",
+        "Nusach": "Ashkenaz",
+        "Tonight": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sote",
+      "Name": "Omer Tonight English",
+      "UserValue": "Omer Tonight English",
+      "Description": "Tonight's Omer count in English ",
+      "Visible": true,
+      "Value": {
+        "type": "omer",
+        "Day": "CivilDay",
+        "Text": "English",
+        "Nusach": "Ashkenaz",
+        "Tonight": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shh",
+      "Name": "Jew. Holiday Hebrew",
+      "UserValue": "Jew. Holiday Hebrew",
+      "Description": "Holiday name in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "holiday",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "Style": "Standard",
+        "Separator": ", ",
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shs",
+      "Name": "Jew. Holiday English",
+      "UserValue": "Jew. Holiday English",
+      "Description": "Holiday name in English ",
+      "Visible": false,
+      "Value": {
+        "type": "holiday",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "Style": "Standard",
+        "Separator": ", ",
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shsp",
+      "Name": "Jew. Holiday Sephardi",
+      "UserValue": "Jew. Holiday Sephardi",
+      "Description": "Holiday name in English, Sephardi spelling ",
+      "Visible": true,
+      "Value": {
+        "type": "holiday",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "Style": "Sephardi",
+        "Separator": ", ",
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shl",
+      "Name": "Hallel Hebrew",
+      "UserValue": "Hallel Hebrew",
+      "Description": "Hallel said today (half or full) in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "liturgyText",
+        "Day": "CivilDay",
+        "Item": "Hallel",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "shle",
+      "Name": "Hallel English",
+      "UserValue": "Hallel English",
+      "Description": "Hallel said today (half or full) in English ",
+      "Visible": true,
+      "Value": {
+        "type": "liturgyText",
+        "Day": "CivilDay",
+        "Item": "Hallel",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "smo",
+      "Name": "Molad Hebrew",
+      "UserValue": "Molad Hebrew",
+      "Description": "Molad being announced, in Hebrew, shown only on Shabbos Mevarchim ",
+      "Visible": true,
+      "Value": {
+        "type": "molad",
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "smoe",
+      "Name": "Molad English",
+      "UserValue": "Molad English",
+      "Description": "Molad being announced, in English, shown only on Shabbos Mevarchim ",
+      "Visible": true,
+      "Value": {
+        "type": "molad",
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "skl3h",
+      "Name": "Kiddush Levana 3 Days to Halfway",
+      "UserValue": "Kiddush Levana 3 Days to Halfway",
+      "Description": "Kiddush Levana, 3 days after the molad until halfway: when it begins until that night, then when it ends, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "kiddushLevana",
+        "Start": "Earliest3Days",
+        "End": "LatestHalfway",
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "skl3he",
+      "Name": "Kiddush Levana 3 Days to Halfway English",
+      "UserValue": "Kiddush Levana 3 Days to Halfway English",
+      "Description": "Kiddush Levana, 3 days after the molad until halfway: when it begins until that night, then when it ends, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "kiddushLevana",
+        "Start": "Earliest3Days",
+        "End": "LatestHalfway",
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "skl315",
+      "Name": "Kiddush Levana 3 to 15 Days",
+      "UserValue": "Kiddush Levana 3 to 15 Days",
+      "Description": "Kiddush Levana, 3 days after the molad until 15 days: when it begins until that night, then when it ends, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "kiddushLevana",
+        "Start": "Earliest3Days",
+        "End": "Latest15Days",
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "skl315e",
+      "Name": "Kiddush Levana 3 to 15 Days English",
+      "UserValue": "Kiddush Levana 3 to 15 Days English",
+      "Description": "Kiddush Levana, 3 days after the molad until 15 days: when it begins until that night, then when it ends, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "kiddushLevana",
+        "Start": "Earliest3Days",
+        "End": "Latest15Days",
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "skl7h",
+      "Name": "Kiddush Levana 7 Days to Halfway",
+      "UserValue": "Kiddush Levana 7 Days to Halfway",
+      "Description": "Kiddush Levana, 7 days after the molad until halfway: when it begins until that night, then when it ends, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "kiddushLevana",
+        "Start": "Earliest7Days",
+        "End": "LatestHalfway",
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "skl7he",
+      "Name": "Kiddush Levana 7 Days to Halfway English",
+      "UserValue": "Kiddush Levana 7 Days to Halfway English",
+      "Description": "Kiddush Levana, 7 days after the molad until halfway: when it begins until that night, then when it ends, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "kiddushLevana",
+        "Start": "Earliest7Days",
+        "End": "LatestHalfway",
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "skl715",
+      "Name": "Kiddush Levana 7 to 15 Days",
+      "UserValue": "Kiddush Levana 7 to 15 Days",
+      "Description": "Kiddush Levana, 7 days after the molad until 15 days: when it begins until that night, then when it ends, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "kiddushLevana",
+        "Start": "Earliest7Days",
+        "End": "Latest15Days",
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "skl715e",
+      "Name": "Kiddush Levana 7 to 15 Days English",
+      "UserValue": "Kiddush Levana 7 to 15 Days English",
+      "Description": "Kiddush Levana, 7 days after the molad until 15 days: when it begins until that night, then when it ends, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "kiddushLevana",
+        "Start": "Earliest7Days",
+        "End": "Latest15Days",
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shf",
+      "Name": "Haftarah Ashkenaz",
+      "UserValue": "Haftarah Ashkenaz",
+      "Description": "Today's haftarah, Ashkenaz, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "haftarah",
+        "Custom": "Ashkenaz",
+        "ThisShabbos": false,
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shfe",
+      "Name": "Haftarah Ashkenaz English",
+      "UserValue": "Haftarah Ashkenaz English",
+      "Description": "Today's haftarah, Ashkenaz, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "haftarah",
+        "Custom": "Ashkenaz",
+        "ThisShabbos": false,
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shfs",
+      "Name": "Haftarah Sephardi",
+      "UserValue": "Haftarah Sephardi",
+      "Description": "Today's haftarah, Sephardi, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "haftarah",
+        "Custom": "Sephardi",
+        "ThisShabbos": false,
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shfse",
+      "Name": "Haftarah Sephardi English",
+      "UserValue": "Haftarah Sephardi English",
+      "Description": "Today's haftarah, Sephardi, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "haftarah",
+        "Custom": "Sephardi",
+        "ThisShabbos": false,
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shfc",
+      "Name": "Haftarah Chabad",
+      "UserValue": "Haftarah Chabad",
+      "Description": "Today's haftarah, Chabad, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "haftarah",
+        "Custom": "Chabad",
+        "ThisShabbos": false,
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shfce",
+      "Name": "Haftarah Chabad English",
+      "UserValue": "Haftarah Chabad English",
+      "Description": "Today's haftarah, Chabad, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "haftarah",
+        "Custom": "Chabad",
+        "ThisShabbos": false,
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shb",
+      "Name": "Shabbos Haftarah Ashkenaz",
+      "UserValue": "Shabbos Haftarah Ashkenaz",
+      "Description": "This Shabbos's haftarah, Ashkenaz, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "haftarah",
+        "Custom": "Ashkenaz",
+        "ThisShabbos": true,
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shbe",
+      "Name": "Shabbos Haftarah Ashkenaz English",
+      "UserValue": "Shabbos Haftarah Ashkenaz English",
+      "Description": "This Shabbos's haftarah, Ashkenaz, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "haftarah",
+        "Custom": "Ashkenaz",
+        "ThisShabbos": true,
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shbs",
+      "Name": "Shabbos Haftarah Sephardi",
+      "UserValue": "Shabbos Haftarah Sephardi",
+      "Description": "This Shabbos's haftarah, Sephardi, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "haftarah",
+        "Custom": "Sephardi",
+        "ThisShabbos": true,
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shbse",
+      "Name": "Shabbos Haftarah Sephardi English",
+      "UserValue": "Shabbos Haftarah Sephardi English",
+      "Description": "This Shabbos's haftarah, Sephardi, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "haftarah",
+        "Custom": "Sephardi",
+        "ThisShabbos": true,
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shbc",
+      "Name": "Shabbos Haftarah Chabad",
+      "UserValue": "Shabbos Haftarah Chabad",
+      "Description": "This Shabbos's haftarah, Chabad, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "haftarah",
+        "Custom": "Chabad",
+        "ThisShabbos": true,
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "shbce",
+      "Name": "Shabbos Haftarah Chabad English",
+      "UserValue": "Shabbos Haftarah Chabad English",
+      "Description": "This Shabbos's haftarah, Chabad, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "haftarah",
+        "Custom": "Chabad",
+        "ThisShabbos": true,
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "spa",
+      "Name": "Pirkei Avos",
+      "UserValue": "Pirkei Avos",
+      "Description": "This Shabbos's Pirkei Avos chapter, all summer, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "pirkeiAvos",
+        "Custom": "AllSummer",
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "spae",
+      "Name": "Pirkei Avos English",
+      "UserValue": "Pirkei Avos English",
+      "Description": "This Shabbos's Pirkei Avos chapter, all summer, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "pirkeiAvos",
+        "Custom": "AllSummer",
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "spap",
+      "Name": "Pirkei Avos Until Shavuos",
+      "UserValue": "Pirkei Avos Until Shavuos",
+      "Description": "This Shabbos's Pirkei Avos chapter, Pesach to Shavuos, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "pirkeiAvos",
+        "Custom": "PesachToShavuos",
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "spape",
+      "Name": "Pirkei Avos Until Shavuos English",
+      "UserValue": "Pirkei Avos Until Shavuos English",
+      "Description": "This Shabbos's Pirkei Avos chapter, Pesach to Shavuos, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "pirkeiAvos",
+        "Custom": "PesachToShavuos",
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sd",
+      "Name": "Daf Yomi",
+      "UserValue": "Daf Yomi",
+      "Description": "Daf Yomi in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "dafYomi",
+        "Hebrew": true,
+        "Punctuation": true,
+        "Prefix": "דף יומי",
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sde",
+      "Name": "Daf Yomi English",
+      "UserValue": "Daf Yomi English",
+      "Description": "Daf Yomi in English, e.g., Berachos 12 ",
+      "Visible": true,
+      "Value": {
+        "type": "dafYomi",
+        "Hebrew": false,
+        "Punctuation": true,
+        "Prefix": "דף יומי",
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sth",
+      "Name": "Tehillim Monthly",
+      "UserValue": "Tehillim Monthly",
+      "Description": "Today's Tehillim in the monthly cycle, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "tehillim",
+        "Weekly": false,
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sthe",
+      "Name": "Tehillim Monthly English",
+      "UserValue": "Tehillim Monthly English",
+      "Description": "Today's Tehillim in the monthly cycle ",
+      "Visible": true,
+      "Value": {
+        "type": "tehillim",
+        "Weekly": false,
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "stw",
+      "Name": "Tehillim Weekly",
+      "UserValue": "Tehillim Weekly",
+      "Description": "Today's Tehillim in the weekly cycle, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "tehillim",
+        "Weekly": true,
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "stwe",
+      "Name": "Tehillim Weekly English",
+      "UserValue": "Tehillim Weekly English",
+      "Description": "Today's Tehillim in the weekly cycle ",
+      "Visible": true,
+      "Value": {
+        "type": "tehillim",
+        "Weekly": true,
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sr1",
+      "Name": "Rambam 1 Chapter",
+      "UserValue": "Rambam 1 Chapter",
+      "Description": "Today's Rambam, one chapter a day, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "rambam",
+        "ThreeChapters": false,
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sr1e",
+      "Name": "Rambam 1 Chapter English",
+      "UserValue": "Rambam 1 Chapter English",
+      "Description": "Today's Rambam, one chapter a day, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "rambam",
+        "ThreeChapters": false,
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sr3",
+      "Name": "Rambam 3 Chapters",
+      "UserValue": "Rambam 3 Chapters",
+      "Description": "Today's Rambam, three chapters a day, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "rambam",
+        "ThreeChapters": true,
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sr3e",
+      "Name": "Rambam 3 Chapters English",
+      "UserValue": "Rambam 3 Chapters English",
+      "Description": "Today's Rambam, three chapters a day, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "rambam",
+        "ThreeChapters": true,
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "ssl",
+      "Name": "Selichos",
+      "UserValue": "Selichos",
+      "Description": "Selichos said today, Ashkenaz, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "selichos",
+        "Custom": "Ashkenaz",
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "ssle",
+      "Name": "Selichos English",
+      "UserValue": "Selichos English",
+      "Description": "Selichos said today, Ashkenaz, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "selichos",
+        "Custom": "Ashkenaz",
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "ssls",
+      "Name": "Selichos Sephardi",
+      "UserValue": "Selichos Sephardi",
+      "Description": "Selichos said today, Sephardi, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "selichos",
+        "Custom": "Sephardi",
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sslse",
+      "Name": "Selichos Sephardi English",
+      "UserValue": "Selichos Sephardi English",
+      "Description": "Selichos said today, Sephardi, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "selichos",
+        "Custom": "Sephardi",
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "scd",
+      "Name": "Chanukah Day",
+      "UserValue": "Chanukah Day",
+      "Description": "Day of Chanukah in Hebrew letters ",
+      "Visible": true,
+      "Value": {
+        "type": "chanukahDay",
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "scde",
+      "Name": "Chanukah Day Number",
+      "UserValue": "Chanukah Day Number",
+      "Description": "Day of Chanukah as a number ",
+      "Visible": true,
+      "Value": {
+        "type": "chanukahDay",
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sin",
+      "Name": "Tefila Insertions",
+      "UserValue": "Tefila Insertions",
+      "Description": "Insertions said in today's tefila, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "insertions",
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "sine",
+      "Name": "Tefila Insertions English",
+      "UserValue": "Tefila Insertions English",
+      "Description": "Insertions said in today's tefila, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "insertions",
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "scc",
+      "Name": "Clock Change Tonight",
+      "UserValue": "Clock Change Tonight",
+      "Description": "Clock change tonight, in Hebrew ",
+      "Visible": true,
+      "Value": {
+        "type": "clockChange",
+        "Next": false,
+        "Hebrew": true,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "scce",
+      "Name": "Clock Change Tonight English",
+      "UserValue": "Clock Change Tonight English",
+      "Description": "Clock change tonight, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "clockChange",
+        "Next": false,
+        "Hebrew": false,
+        "EntryType": "Special"
+      }
+    },
+    {
+      "Key": "bmv",
+      "Name": "Mevarchim",
+      "UserValue": "Mevarchim",
+      "Description": "Indicates if it's Shabbat Mevarchim ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "ShabbosMevarchim",
+        "Day": "ShabbosOrYomTov",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "brc",
+      "Name": "Rosh Chodesh",
+      "UserValue": "Rosh Chodesh",
+      "Description": "Indicates if it's Rosh Chodesh ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "RoshChodesh",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "blo",
+      "Name": "Ledovid Ori",
+      "UserValue": "Ledovid Ori",
+      "Description": "Indicates if it's Ledovid Ori period ",
+      "Visible": false,
+      "Value": {
+        "type": "condition",
+        "Condition": "LeDovid",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bsh",
+      "Name": "Shabbos",
+      "UserValue": "Shabbos",
+      "Description": "Indicates if today is Shabbat ",
+      "Visible": false,
+      "Value": {
+        "type": "condition",
+        "Condition": "Shabbos",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "byv",
+      "Name": "Ya'alleh Veyova",
+      "UserValue": "Ya'alleh Veyova",
+      "Description": "Indicates if Yaleh Veyavo is recited today ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "YaalehVeyavo",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bay",
+      "Name": "Ata Yotzartu",
+      "UserValue": "Ata Yotzartu",
+      "Description": "Indicates if Ata Yatzarta is recited today ",
+      "Visible": false,
+      "Value": {
+        "type": "condition",
+        "Condition": "AtaYatzarta",
+        "Day": "ShabbosOrYomTov",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bvt",
+      "Name": "Vesen Tal",
+      "UserValue": "Vesen Tal",
+      "Description": "Indicates if Vesen Tal is recited today ",
+      "Visible": true,
+      "Value": {
+        "type": "liturgyText",
+        "Day": "CivilDay",
+        "Item": "RainRequest",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bmh",
+      "Name": "Mashiv HaRuach",
+      "UserValue": "Mashiv HaRuach",
+      "Description": "Indicates if Mashiv HaRuach is recited today ",
+      "Visible": true,
+      "Value": {
+        "type": "liturgyText",
+        "Day": "CivilDay",
+        "Item": "RainPraise",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bah",
+      "Name": "Al Hanisim",
+      "UserValue": "Al Hanisim",
+      "Description": "Indicates if Al HaNisim is recited today ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "AlHanisim",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bch",
+      "Name": "Chol Hamoed",
+      "UserValue": "Chol Hamoed",
+      "Description": "Indicates if today is Chol Hamoed ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "CholHamoed",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "byt",
+      "Name": "Yom Tov",
+      "UserValue": "Yom Tov",
+      "Description": "Indicates if it's Yom Tov ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "YomTov",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "byte",
+      "Name": "Yom Tov English",
+      "UserValue": "Yom Tov English",
+      "Description": "Indicates if it's Yom Tov, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "YomTov",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bsy",
+      "Name": "Shabbos or Yom Tov",
+      "UserValue": "Shabbos or Yom Tov",
+      "Description": "Indicates if it's Shabbos or Yom Tov ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "ShabbosOrYomTov",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bsye",
+      "Name": "Shabbos or Yom Tov English",
+      "UserValue": "Shabbos or Yom Tov English",
+      "Description": "Indicates if it's Shabbos or Yom Tov, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "ShabbosOrYomTov",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bes",
+      "Name": "Erev Shabbos",
+      "UserValue": "Erev Shabbos",
+      "Description": "Indicates if today is Erev Shabbos ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "ErevShabbos",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bese",
+      "Name": "Erev Shabbos English",
+      "UserValue": "Erev Shabbos English",
+      "Description": "Indicates if today is Erev Shabbos, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "ErevShabbos",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bey",
+      "Name": "Erev Yom Tov",
+      "UserValue": "Erev Yom Tov",
+      "Description": "Indicates if today is Erev Yom Tov ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "ErevYomTov",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "beye",
+      "Name": "Erev Yom Tov English",
+      "UserValue": "Erev Yom Tov English",
+      "Description": "Indicates if today is Erev Yom Tov, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "ErevYomTov",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bcn",
+      "Name": "Chanukah",
+      "UserValue": "Chanukah",
+      "Description": "Indicates if it's Chanukah ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "Chanukah",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bcne",
+      "Name": "Chanukah English",
+      "UserValue": "Chanukah English",
+      "Description": "Indicates if it's Chanukah, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "Chanukah",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bpu",
+      "Name": "Purim",
+      "UserValue": "Purim",
+      "Description": "Indicates if today is Purim (as observed here) ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "PurimObserved",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bpue",
+      "Name": "Purim English",
+      "UserValue": "Purim English",
+      "Description": "Indicates if today is Purim (as observed here), in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "PurimObserved",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bfd",
+      "Name": "Fast Day",
+      "UserValue": "Fast Day",
+      "Description": "Indicates if today is a fast day ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "FastDay",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bfde",
+      "Name": "Fast Day English",
+      "UserValue": "Fast Day English",
+      "Description": "Indicates if today is a fast day, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "FastDay",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bat",
+      "Name": "Aseres Yemei Teshuva",
+      "UserValue": "Aseres Yemei Teshuva",
+      "Description": "Indicates if it's Aseres Yemei Teshuva ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "AseresYemeiTeshuva",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bate",
+      "Name": "Aseres Yemei Teshuva English",
+      "UserValue": "Aseres Yemei Teshuva English",
+      "Description": "Indicates if it's Aseres Yemei Teshuva, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "AseresYemeiTeshuva",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bsf",
+      "Name": "Sefira",
+      "UserValue": "Sefira",
+      "Description": "Indicates if it's Sefiras HaOmer ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "Sefira",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bsfe",
+      "Name": "Sefira English",
+      "UserValue": "Sefira English",
+      "Description": "Indicates if it's Sefiras HaOmer, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "Sefira",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "btw",
+      "Name": "Three Weeks",
+      "UserValue": "Three Weeks",
+      "Description": "Indicates if it's the Three Weeks ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "ThreeWeeks",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "btwe",
+      "Name": "Three Weeks English",
+      "UserValue": "Three Weeks English",
+      "Description": "Indicates if it's the Three Weeks, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "ThreeWeeks",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bnd",
+      "Name": "Nine Days",
+      "UserValue": "Nine Days",
+      "Description": "Indicates if it's the Nine Days ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "NineDays",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bnde",
+      "Name": "Nine Days English",
+      "UserValue": "Nine Days English",
+      "Description": "Indicates if it's the Nine Days, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "NineDays",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bsb",
+      "Name": "Shavua Shechal Bo",
+      "UserValue": "Shavua Shechal Bo",
+      "Description": "Indicates if it's Shavua Shechal Bo ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "ShavuaShechalBo",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bsbe",
+      "Name": "Shavua Shechal Bo English",
+      "UserValue": "Shavua Shechal Bo English",
+      "Description": "Indicates if it's Shavua Shechal Bo, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "ShavuaShechalBo",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bet",
+      "Name": "Eruv Tavshilin",
+      "UserValue": "Eruv Tavshilin",
+      "Description": "Indicates if Eruv Tavshilin is made today ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "EruvTavshilin",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bete",
+      "Name": "Eruv Tavshilin English",
+      "UserValue": "Eruv Tavshilin English",
+      "Description": "Indicates if Eruv Tavshilin is made today, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "EruvTavshilin",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bmu",
+      "Name": "Mussaf",
+      "UserValue": "Mussaf",
+      "Description": "Indicates if Mussaf is said today ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "Mussaf",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bmue",
+      "Name": "Mussaf English",
+      "UserValue": "Mussaf English",
+      "Description": "Indicates if Mussaf is said today, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "Mussaf",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bhk",
+      "Name": "HaMelech HaKadosh",
+      "UserValue": "HaMelech HaKadosh",
+      "Description": "Indicates if HaMelech HaKadosh is said today ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "HaMelechHakadosh",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bhke",
+      "Name": "HaMelech HaKadosh English",
+      "UserValue": "HaMelech HaKadosh English",
+      "Description": "Indicates if HaMelech HaKadosh is said today, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "HaMelechHakadosh",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bhm",
+      "Name": "HaMelech HaMishpat",
+      "UserValue": "HaMelech HaMishpat",
+      "Description": "Indicates if HaMelech HaMishpat is said today ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "HaMelechHamishpat",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bhme",
+      "Name": "HaMelech HaMishpat English",
+      "UserValue": "HaMelech HaMishpat English",
+      "Description": "Indicates if HaMelech HaMishpat is said today, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "HaMelechHamishpat",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bzo",
+      "Name": "Zochreinu",
+      "UserValue": "Zochreinu",
+      "Description": "Indicates if Zochreinu is said today ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "Zochreinu",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bzoe",
+      "Name": "Zochreinu English",
+      "UserValue": "Zochreinu English",
+      "Description": "Indicates if Zochreinu is said today, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "Zochreinu",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bhl",
+      "Name": "Hallel Today",
+      "UserValue": "Hallel Today",
+      "Description": "Indicates if Hallel is said today ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "Hallel",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bhle",
+      "Name": "Hallel Today English",
+      "UserValue": "Hallel Today English",
+      "Description": "Indicates if Hallel is said today, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "Hallel",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bty",
+      "Name": "Tonight Yom Tov",
+      "UserValue": "Tonight Yom Tov",
+      "Description": "Indicates if tonight is Yom Tov ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "TonightIsYomTov",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "btye",
+      "Name": "Tonight Yom Tov English",
+      "UserValue": "Tonight Yom Tov English",
+      "Description": "Indicates if tonight is Yom Tov, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "TonightIsYomTov",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bny",
+      "Name": "Tomorrow Night Yom Tov",
+      "UserValue": "Tomorrow Night Yom Tov",
+      "Description": "Indicates if tomorrow night is Yom Tov ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "TomorrowNightIsYomTov",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bnye",
+      "Name": "Tomorrow Night Yom Tov English",
+      "UserValue": "Tomorrow Night Yom Tov English",
+      "Description": "Indicates if tomorrow night is Yom Tov, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "TomorrowNightIsYomTov",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bcl",
+      "Name": "Candle Lighting Today",
+      "UserValue": "Candle Lighting Today",
+      "Description": "Indicates if there is candle lighting today ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "HasCandleLighting",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bcle",
+      "Name": "Candle Lighting Today English",
+      "UserValue": "Candle Lighting Today English",
+      "Description": "Indicates if there is candle lighting today, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "HasCandleLighting",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bcf",
+      "Name": "Candles After Nightfall",
+      "UserValue": "Candles After Nightfall",
+      "Description": "Indicates if candles are lit tonight after nightfall from an existing flame ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "CandlesAfterNightfall",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bcfe",
+      "Name": "Candles After Nightfall English",
+      "UserValue": "Candles After Nightfall English",
+      "Description": "Indicates if candles are lit tonight after nightfall from an existing flame, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "CandlesAfterNightfall",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bmf",
+      "Name": "Minor Fast",
+      "UserValue": "Minor Fast",
+      "Description": "Indicates if today is a minor fast ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "MinorFast",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bmfe",
+      "Name": "Minor Fast English",
+      "UserValue": "Minor Fast English",
+      "Description": "Indicates if today is a minor fast, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "MinorFast",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bfb",
+      "Name": "Fast Begins Tonight",
+      "UserValue": "Fast Begins Tonight",
+      "Description": "Indicates if a fast begins tonight ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "FastBeginsTonight",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bfbe",
+      "Name": "Fast Begins Tonight English",
+      "UserValue": "Fast Begins Tonight English",
+      "Description": "Indicates if a fast begins tonight, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "FastBeginsTonight",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bab",
+      "Name": "Assur Bemelacha",
+      "UserValue": "Assur Bemelacha",
+      "Description": "Indicates if melacha is prohibited (Shabbos or Yom Tov) ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "AssurBemelacha",
+        "Day": "HebrewDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "babe",
+      "Name": "Assur Bemelacha English",
+      "UserValue": "Assur Bemelacha English",
+      "Description": "Indicates if melacha is prohibited (Shabbos or Yom Tov), in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "AssurBemelacha",
+        "Day": "HebrewDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bts",
+      "Name": "V'sein Tal Starts Tonight",
+      "UserValue": "V'sein Tal Starts Tonight",
+      "Description": "Indicates if V'sein tal u'matar begins tonight ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "VeseinTalStartsTonight",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "btse",
+      "Name": "V'sein Tal Starts Tonight English",
+      "UserValue": "V'sein Tal Starts Tonight English",
+      "Description": "Indicates if V'sein tal u'matar begins tonight, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "VeseinTalStartsTonight",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bte",
+      "Name": "V'sein Tal Ends Tonight",
+      "UserValue": "V'sein Tal Ends Tonight",
+      "Description": "Indicates if V'sein tal u'matar ends tonight ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "VeseinTalEndsTonight",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "btee",
+      "Name": "V'sein Tal Ends Tonight English",
+      "UserValue": "V'sein Tal Ends Tonight English",
+      "Description": "Indicates if V'sein tal u'matar ends tonight, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "VeseinTalEndsTonight",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "btt",
+      "Name": "Tefilas Tal",
+      "UserValue": "Tefilas Tal",
+      "Description": "Indicates if Tefilas Tal is said at Mussaf today ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "TefilasTal",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "btte",
+      "Name": "Tefilas Tal English",
+      "UserValue": "Tefilas Tal English",
+      "Description": "Indicates if Tefilas Tal is said at Mussaf today, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "TefilasTal",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "btg",
+      "Name": "Tefilas Geshem",
+      "UserValue": "Tefilas Geshem",
+      "Description": "Indicates if Tefilas Geshem is said at Mussaf today ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "TefilasGeshem",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "btge",
+      "Name": "Tefilas Geshem English",
+      "UserValue": "Tefilas Geshem English",
+      "Description": "Indicates if Tefilas Geshem is said at Mussaf today, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "TefilasGeshem",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bkl3",
+      "Name": "Kiddush Levana Begins 3 Days",
+      "UserValue": "Kiddush Levana Begins 3 Days",
+      "Description": "Indicates if Kiddush Levana begins tonight, 3 days after the molad ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "KiddushLevanaEarliest3Days",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bkl3e",
+      "Name": "Kiddush Levana Begins 3 Days English",
+      "UserValue": "Kiddush Levana Begins 3 Days English",
+      "Description": "Indicates if Kiddush Levana begins tonight, 3 days after the molad, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "KiddushLevanaEarliest3Days",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bkl7",
+      "Name": "Kiddush Levana Begins 7 Days",
+      "UserValue": "Kiddush Levana Begins 7 Days",
+      "Description": "Indicates if Kiddush Levana begins tonight, 7 days after the molad ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "KiddushLevanaEarliest7Days",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bkl7e",
+      "Name": "Kiddush Levana Begins 7 Days English",
+      "UserValue": "Kiddush Levana Begins 7 Days English",
+      "Description": "Indicates if Kiddush Levana begins tonight, 7 days after the molad, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "KiddushLevanaEarliest7Days",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bklh",
+      "Name": "Kiddush Levana Ends Halfway",
+      "UserValue": "Kiddush Levana Ends Halfway",
+      "Description": "Indicates if it's the last night for Kiddush Levana, halfway to the next molad ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "KiddushLevanaLatestHalfway",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bklhe",
+      "Name": "Kiddush Levana Ends Halfway English",
+      "UserValue": "Kiddush Levana Ends Halfway English",
+      "Description": "Indicates if it's the last night for Kiddush Levana, halfway to the next molad, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "KiddushLevanaLatestHalfway",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bkl15",
+      "Name": "Kiddush Levana Ends 15 Days",
+      "UserValue": "Kiddush Levana Ends 15 Days",
+      "Description": "Indicates if it's the last night for Kiddush Levana, 15 days after the molad ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "KiddushLevanaLatest15Days",
+        "Day": "CivilDay",
+        "Hebrew": true,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "bkl15e",
+      "Name": "Kiddush Levana Ends 15 Days English",
+      "UserValue": "Kiddush Levana Ends 15 Days English",
+      "Description": "Indicates if it's the last night for Kiddush Levana, 15 days after the molad, in English ",
+      "Visible": true,
+      "Value": {
+        "type": "condition",
+        "Condition": "KiddushLevanaLatest15Days",
+        "Day": "CivilDay",
+        "Hebrew": false,
+        "EntryType": "Bool"
+      }
+    },
+    {
+      "Key": "zal1",
+      "Name": "Alos",
+      "UserValue": "Alos",
+      "Description": "Zman - Alos HaShachar, 72 fixed minutes before netz ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "עלות השחר",
+        "RoundUp": true,
+        "Day": "Today",
+        "CopyDate": false,
+        "Time": {
+          "type": "offset",
+          "From": {
+            "type": "ref",
+            "Key": "zne1"
+          },
+          "Minutes": -72
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zta1",
+      "Name": "Tefillin",
+      "UserValue": "Tefillin",
+      "Description": "Zman - Earliest talis and tefillin, sun 10.2 degrees below the horizon ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "טלית ותפילין",
+        "RoundUp": true,
+        "Day": "Today",
+        "CopyDate": false,
+        "Time": {
+          "type": "catalog",
+          "Key": "Yakir102"
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zne1",
+      "Name": "Netz",
+      "UserValue": "Netz",
+      "Description": "Zman - Sunrise, standard calendar horizon ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "הנץ החמה",
+        "RoundUp": true,
+        "Day": "Today",
+        "CopyDate": false,
+        "Time": {
+          "type": "degrees",
+          "Degrees": 0.8333,
+          "Side": "Morning"
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zsh1",
+      "Name": "Shma MGA 16.1",
+      "UserValue": "Shma MGA 16.1",
+      "Description": "Zman - Sof Zman Shma, MGA 72 minutes as 16.1 degrees ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "סוף זמן ק״ש מג״א",
+        "RoundUp": false,
+        "Day": "Today",
+        "CopyDate": false,
+        "Time": {
+          "type": "catalog",
+          "Key": "ShemaMA72"
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zsh2",
+      "Name": "Shma MGA 72",
+      "UserValue": "Shma MGA 72",
+      "Description": "Zman - Sof Zman Shma, MGA 72 fixed minutes ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "סוף זמן ק״ש מג״א",
+        "RoundUp": false,
+        "Day": "Today",
+        "CopyDate": false,
+        "Time": {
+          "type": "hours",
+          "Start": {
+            "type": "ref",
+            "Key": "zal1"
+          },
+          "End": {
+            "type": "ref",
+            "Key": "zrt1"
+          },
+          "Hours": 3
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zsh3",
+      "Name": "Shma GRA",
+      "UserValue": "Shma GRA",
+      "Description": "Zman - Sof Zman Shma, GRA ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "סוף זמן ק״ש גר״א",
+        "RoundUp": false,
+        "Day": "Today",
+        "CopyDate": false,
+        "Time": {
+          "type": "hours",
+          "Start": {
+            "type": "ref",
+            "Key": "zne1"
+          },
+          "End": {
+            "type": "ref",
+            "Key": "zsk1"
+          },
+          "Hours": 3
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "ztf1",
+      "Name": "Tefila MGA",
+      "UserValue": "Tefila MGA",
+      "Description": "Zman - Sof Zman Tefila, MGA 72 fixed minutes ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "סוף זמן תפילה מג״א",
+        "RoundUp": false,
+        "Day": "Today",
+        "CopyDate": false,
+        "Time": {
+          "type": "hours",
+          "Start": {
+            "type": "ref",
+            "Key": "zal1"
+          },
+          "End": {
+            "type": "ref",
+            "Key": "zrt1"
+          },
+          "Hours": 4
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "ztf2",
+      "Name": "Tefila GRA",
+      "UserValue": "Tefila GRA",
+      "Description": "Zman - Sof Zman Tefila, GRA ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "סוף זמן תפילה גר״א",
+        "RoundUp": false,
+        "Day": "Today",
+        "CopyDate": false,
+        "Time": {
+          "type": "hours",
+          "Start": {
+            "type": "ref",
+            "Key": "zne1"
+          },
+          "End": {
+            "type": "ref",
+            "Key": "zsk1"
+          },
+          "Hours": 4
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zch1",
+      "Name": "Chatzos",
+      "UserValue": "Chatzos",
+      "Description": "Zman - Chatzos, true solar noon ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "חצות היום",
+        "RoundUp": false,
+        "Day": "Today",
+        "CopyDate": false,
+        "Time": {
+          "type": "solarNoon"
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zmk1",
+      "Name": "Mincha Ketana MGA",
+      "UserValue": "Mincha Ketana MGA",
+      "Description": "Zman - Mincha Ketana, MGA 72 fixed minutes ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "מנחה קטנה מג״א",
+        "RoundUp": true,
+        "Day": "Today",
+        "CopyDate": false,
+        "Time": {
+          "type": "hours",
+          "Start": {
+            "type": "ref",
+            "Key": "zal1"
+          },
+          "End": {
+            "type": "ref",
+            "Key": "zrt1"
+          },
+          "Hours": 9.5
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zpl1",
+      "Name": "Plag GRA",
+      "UserValue": "Plag GRA",
+      "Description": "Zman - Plag HaMincha, GRA ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "פלג המנחה גר״א",
+        "RoundUp": true,
+        "Day": "Today",
+        "CopyDate": false,
+        "Time": {
+          "type": "hours",
+          "Start": {
+            "type": "ref",
+            "Key": "zne1"
+          },
+          "End": {
+            "type": "ref",
+            "Key": "zsk1"
+          },
+          "Hours": 10.75
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zpl2",
+      "Name": "Plag MGA",
+      "UserValue": "Plag MGA",
+      "Description": "Zman - Plag HaMincha, MGA 72 fixed minutes ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "פלג המנחה מג״א",
+        "RoundUp": true,
+        "Day": "Today",
+        "CopyDate": false,
+        "Time": {
+          "type": "hours",
+          "Start": {
+            "type": "ref",
+            "Key": "zal1"
+          },
+          "End": {
+            "type": "ref",
+            "Key": "zrt1"
+          },
+          "Hours": 10.75
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zcl1",
+      "Name": "Candle Lighting",
+      "UserValue": "Candle Lighting",
+      "Description": "Zman - Candle lighting, 15 minutes before shkia ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "הדלקת נרות",
+        "RoundUp": false,
+        "Day": "NextErevShabbosOrYomTov",
+        "CopyDate": false,
+        "Time": {
+          "type": "offset",
+          "From": {
+            "type": "ref",
+            "Key": "zsk1"
+          },
+          "Minutes": -15
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zsk1",
+      "Name": "Shkia",
+      "UserValue": "Shkia",
+      "Description": "Zman - Sunset, standard calendar horizon ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "שקיעת החמה",
+        "RoundUp": false,
+        "Day": "Today",
+        "CopyDate": false,
+        "Time": {
+          "type": "degrees",
+          "Degrees": 0.8333,
+          "Side": "Evening"
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zrt1",
+      "Name": "Rabbeinu Tam",
+      "UserValue": "Rabbeinu Tam",
+      "Description": "Zman - Rabbeinu Tam, 72 fixed minutes after shkia ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "רבינו תם",
+        "RoundUp": true,
+        "Day": "Today",
+        "CopyDate": false,
+        "Time": {
+          "type": "offset",
+          "From": {
+            "type": "ref",
+            "Key": "zsk1"
+          },
+          "Minutes": 72
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zcu1",
+      "Name": "Motzei Shabbos Tosefes",
+      "UserValue": "Motzei Shabbos Tosefes",
+      "Description": "Zman - Motzei Shabbos with tosefes, 3 minutes after Rabbeinu Tam ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "מוצאי שבת עם תוספת",
+        "RoundUp": true,
+        "Day": "NextShabbos",
+        "CopyDate": false,
+        "Time": {
+          "type": "offset",
+          "From": {
+            "type": "ref",
+            "Key": "zrt1"
+          },
+          "Minutes": 3
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zcu2",
+      "Name": "Mincha Erev Shabbos",
+      "UserValue": "Mincha Erev Shabbos",
+      "Description": "Zman - Custom: Custom ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "מנחה ערב שבת",
+        "RoundUp": false,
+        "Day": "ThisWeekFriday",
+        "CopyDate": false,
+        "Time": {
+          "type": "offset",
+          "From": {
+            "type": "ref",
+            "Key": "zsk1"
+          },
+          "Minutes": 20
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zcu3",
+      "Name": "Mincha Shabbos",
+      "UserValue": "Mincha Shabbos",
+      "Description": "Zman - Custom: Custom ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "מנחה שבת",
+        "RoundUp": false,
+        "Day": "ThisWeekFriday",
+        "CopyDate": false,
+        "Time": {
+          "type": "offset",
+          "From": {
+            "type": "ref",
+            "Key": "zsk1"
+          },
+          "Minutes": 15
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zac1",
+      "Name": "Achilas Chametz",
+      "UserValue": "Achilas Chametz",
+      "Description": "Zman - Latest time to eat chametz, MGA 72 fixed minutes ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "סוף זמן אכילת חמץ",
+        "RoundUp": false,
+        "Day": "NextErevPesach",
+        "CopyDate": false,
+        "Time": {
+          "type": "hours",
+          "Start": {
+            "type": "ref",
+            "Key": "zal1"
+          },
+          "End": {
+            "type": "ref",
+            "Key": "zrt1"
+          },
+          "Hours": 4
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zsc1",
+      "Name": "Sreifas Chametz",
+      "UserValue": "Sreifas Chametz",
+      "Description": "Zman - Latest time to burn chametz, MGA 72 fixed minutes ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "סוף זמן שריפת חמץ",
+        "RoundUp": false,
+        "Day": "NextErevPesach",
+        "CopyDate": false,
+        "Time": {
+          "type": "hours",
+          "Start": {
+            "type": "ref",
+            "Key": "zal1"
+          },
+          "End": {
+            "type": "ref",
+            "Key": "zrt1"
+          },
+          "Hours": 5
+        },
+        "EntryType": "Zman"
+      }
+    },
+    {
+      "Key": "zfe1",
+      "Name": "Fast Ends",
+      "UserValue": "Fast Ends",
+      "Description": "Zman - Fast ends, 60 minutes after shkia ",
+      "Visible": true,
+      "Value": {
+        "type": "zman",
+        "HebrewName": "סוף הצום",
+        "RoundUp": true,
+        "Day": "NextFastDay",
+        "CopyDate": false,
+        "Time": {
+          "type": "offset",
+          "From": {
+            "type": "ref",
+            "Key": "zsk1"
+          },
+          "Minutes": 60
+        },
+        "EntryType": "Zman"
+      }
+    }
+  ],
+  "Functions": [
+    {
+      "Key": "ftm",
+      "UserValue": "Time Calculations",
+      "Visible": true
+    },
+    {
+      "Key": "fav",
+      "UserValue": "Add Time",
+      "Visible": true
+    },
+    {
+      "Key": "fctn",
+      "UserValue": "Countdown 1",
+      "Visible": true
+    },
+    {
+      "Key": "fctp",
+      "UserValue": "Countdown 2",
+      "Visible": true
+    },
+    {
+      "Key": "fnp",
+      "UserValue": "Next Time",
+      "Visible": true
+    },
+    {
+      "Key": "fnpct",
+      "UserValue": "Next Countdown",
+      "Visible": true
+    },
+    {
+      "Key": "fld",
+      "UserValue": "Daily Line",
+      "Visible": true
+    },
+    {
+      "Key": "flt",
+      "UserValue": "Time Range File",
+      "Visible": true
+    }
+  ],
+  "HighestKeyNumbers": {
+    "zal": 1,
+    "zta": 1,
+    "zne": 1,
+    "zsh": 3,
+    "ztf": 2,
+    "zch": 1,
+    "zmk": 1,
+    "zpl": 2,
+    "zcl": 1,
+    "zsk": 1,
+    "zrt": 1,
+    "zcu": 3,
+    "zac": 1,
+    "zsc": 1,
+    "zfe": 1
+  }
+}
